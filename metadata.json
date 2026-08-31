@@ -1,0 +1,6 @@
+{
+  "name": "React 核心知识点全景学习工程",
+  "description": "基于 React 18 + Vite 的全覆盖 JavaScript 交互式学习与实战工程，涵盖 35 个核心知识点、全交互 Demo、源码展示与避坑指南。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
